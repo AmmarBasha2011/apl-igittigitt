@@ -1,0 +1,20 @@
+{
+  "name": "igittigitt",
+  "package": "igittigitt",
+  "version": "1.0.0",
+  "title": "مكتبة igittigitt — مكتبة igittigitt للغة APL للغة APL",
+  "description": "مكتبة igittigitt للغة APL. كلمات عربية للغة APL تلف حزمة igittigitt.",
+  "entry": "igittigitt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "igittigitt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "igittigitt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-igittigitt"
+}
