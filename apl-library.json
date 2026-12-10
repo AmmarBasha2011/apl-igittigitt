@@ -3,7 +3,7 @@
  "package": "igittigitt",
  "version": "1.0.0",
  "title": "مكتبة igittigitt للغة APL",
- "description": "مكتبة igittigitt للغة APL. كلمات عربية للغة APL تلف حزمة igittigitt.",
+ "description": "تحليل ملفات .gitignore وترشيح المسارات بأسماء عربية: نشر الإعداد ومساره الافتراضي.",
  "entry": "igittigitt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
